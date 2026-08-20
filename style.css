@@ -3,10 +3,13 @@ então se eu quero mudar o estilo de algo
 eu preciso referenciar o nome do elemento ou sua classe */
 /* GERALMENTE NO BODY PADRONIZAMOS MARGENS E ESPAÇAMENTOS  */
 
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
 
 body {
     margin: 0px;
     padding: 0px;
+    font-family: "Merriweather Sans", sans-serif;
 }
 .back-primario {
     background-color:#6ce7e3;
@@ -23,4 +26,109 @@ body {
 
 .content{
     width: 80%;
+}
+
+/*CLASSES DE ESTILIZAÇÃO DE TEXTOS*/
+/*CLASSE PARA TITULO COM COR PRIMÁRIA*/
+.title-1{
+    color:#2d3555;
+}
+
+/* TEXTOS DE APOIO COM COR PRIMÁRIA*/
+.text-info{
+    color:#2d3555;
+}
+
+/*----- CLASSES PARA BOTÕES -----*/
+.btn-primary{
+    background-color: #2d3555;
+    border: none;
+    width: 100%;
+    height: 55px;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 20px;
+}
+.butão{
+    background-color: rgb(108 231 227);
+    border: none;
+    width: 100%;
+    height: 55px;
+    color: rgb(46 54 86);
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 20px;
+}
+
+/*-----CLASSES DE PADRÕES DE MARGENS-----*/
+
+.top1{
+    margin-top: 1vh;
+}
+.top2{
+    margin-top: 2vh;
+}
+.top3{
+    margin-top: 3vh;
+}
+.top4{
+    margin-top: 4vh;
+}
+.top5{
+    margin-top: 5vh;
+}
+
+/* LOGIN*/
+
+.loginF{
+   background-color: rgb(46 54 86);
+}
+
+.loginT{
+    color: rgb(108 231 227);
+}
+.login1{
+    color:white;
+    font-size: 12px;
+    font-weight: 300;
+}
+.login2{
+    color:white;
+    font-size: 12px;
+    font-weight: 200;
+}
+.pass1{
+    color: white;
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    justify-content: end;
+    
+}
+.create{
+    font-weight: bold;
+    text-decoration: underline; 
+}
+.end{
+    color: white;
+    font-size: 12px;
+    font-weight: 300;
+    position: absolute;
+    text-align: center;
+    bottom: 15px;
+    color:white;
+    margin-left: 9%;
+    
+}
+
+.txt-box{
+    background-color: rgb(221 223 235);
+    border: none;
+    width: 100%;
+    height: 55px;
+    color: #8a92b2;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 20px;
 }
